@@ -2,7 +2,7 @@
 
 Iterative development model is a process in which software products are created step-by-step through multiple cycles (iterations). Each iteration improves or adds new parts to the system, and based on the received feedback, changes and corrections are made in the next cycle. The main goal is continuous system development, delivering working versions of the product after each iteration.
 
-## Key Features
+## Main steps:
 1. **Repeated Development** – Development occurs through repeated cycles, where each new cycle builds on and improves the previous one.
 **Cyclic Feedback** – After each development cycle, feedback is collected from users or the development team, which helps guide further work.
 
@@ -33,71 +33,70 @@ In all of these examples, the cycle is repeated along with improvements and opti
 ![](https://lh6.googleusercontent.com/tKHgp1jzF011EbWfODbsapt9-RinhR-BUMCJyhmhNW63UnX3V0FFhW2g6h7YnndgJgXPnKNEkuvft_Szd_SpiduTYvzKO32dvWGZphYkQUvsvDG3ivzdJBg2aGxf0XsuVCydDohGBvVolsWxBw)
 ![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fdblinov.com%2Fblog%2Ftpost%2Ff8l700dbk1-sleng-iterativnii-protsess&psig=AOvVaw0NRgOyis6fEbzBi045hp27&ust=1744356199086000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCODq_P_3zIwDFQAAAAAdAAAAABAE)
 
-## Eelised
+## Benefits
 
-1. Saage kiiresti esimene versioon - esimese töötava versiooni saab luua üsna kiiresti, andes aimu, kuidas süsteem töötab.
+1. Get the first version quickly - you can get the first working version up and running fairly quickly, giving you an idea of how the system works.
 
-2. Tagasiside integreerimine - arendajad saavad kiiresti tagasisidet kasutajatelt ja teistelt sidusrühmadelt, et teha vajalikke muudatusi.
+2. Feedback integration - developers can quickly get feedback from users and other stakeholders to make the necessary changes.
 
-3. Riskide vähendamine - Kuna iga tsükkel on väike ja sõltumatu, aitab see kiiresti avastada ja parandada vigu, minimeerides riske.
+3. Reducing risks - Because each cycle is small and independent, it helps to quickly detect and correct errors, minimising risks.
 
-## Puudused
+## Weaknesses
 
-1. Korduv töö - Mõni muudatus või täiendus võib nõuda töö kordamist mitu korda, mis võib arenguprotsessi aeglustada.
+1. Repeated work - Some changes or additions may require work to be repeated several times, which can slow down the development process.
 
-2. Aja- ja ressursikulud - Iga tsükkel võib nõuda lisaaega ja -ressursse, kuna uus versioon vajab testimist ja täiustamist.
+2. Time and resource costs - Each cycle may require additional time and resources as a new version needs testing and refinement.
 
 
 ***
 
-# Inkrementaalne mudel
+# Incremental Model
 
-Inkrementaalne mudel on lähenemisviis, mille puhul tarkvaratoode luuakse etapiviisiliselt, lisades süsteemi uusi funktsioone (inkremente). Iga inkrement kujutab endast süsteemi lõpetatud, kuid mittetäielikku versiooni, mis lisatakse järk-järgult lõplikule versioonile. Esimestes etappides luuakse põhifunktsioonid ja hiljem lisatakse täiendavaid funktsioone.
+The incremental model is an approach in which a software product is created step-by-step by adding new features (increments) to the system. Each increment represents a completed but partial version of the system, which is gradually added to the final version. In the early stages, core functionalities are developed, and additional features are added later.
+## Main steps:
 
-## Peamised etapid
+    1. **Requirement definition** – In the initial phase, the main system requirements are identified, which will be implemented in different stages.
 
-1. Nõuete määratlemine - algfaasis määratakse kindlaks süsteemi põhinõuded, mida tuleb rakendada erinevates etappides.
+    2. **Design** – A detailed design is created, covering the entire system while taking into account the addition of new features at each stage.
 
-2. Projekteerimine - Töötatakse välja üksikasjalik projekt, mis hõlmab kogu süsteemi, kuid võtab arvesse uute funktsioonide lisamist igas etapis.
+    3. **Development** – The first step is developed, including the core functionalities.
 
-3. Arendus - töötatakse välja esimene samm, mis sisaldab põhifunktsioone.
+    4. **Testing** – The first step is tested to ensure it works correctly.
 
-4. Testimine - esimest sammu testitakse, et tagada selle toimimine.
+    5. ** Enhancements and corrections** – With each subsequent step, new features are added and the system is improved.
 
-5. Täiendused ja parandused - Iga järgneva sammuga lisatakse uusi funktsioone ja parandatakse süsteemi.
+    6. **Deployment** – At the end, the system is ready for use once all increments have been developed and tested.
 
-6. Kasutuselevõtmine - lõpus on süsteem kasutusvalmis, kui kõik juurdekasvud on välja töötatud ja testitud.
+## Example of Increments
 
-## Inkrementide näide
-
-Kasutaja registreerimistarkvara arendamise protsessis rakendatakse esimeses etapis ainult registreerimist ja sisselogimist. Teise sammuga lisatakse parooli taastamise funktsioon ja kolmanda sammuga lisatakse integratsioon sotsiaalvõrgustikuga registreerimiseks kolmanda osapoole konto kaudu. Iga sammuga lisatakse süsteemile uus funktsionaalsus.
+In the development process of user registration software, only registration and login functionalities are implemented in the first phase. In the second step, a password recovery feature is added, and in the third step, integration with a social network is added to allow registration via a third-party account. With each step, new functionality is added to the system.
 
 ![](https://www.guru99.com/images/6-2015/052615_1049_WhatisIncre1.png)
 
-## Eelised
+## Benefits
 
-1. Kiire algus - esimese sammuga saab kiiresti luua toimiva süsteemi, mis aja jooksul laieneb.
+1. A quick start - the first step is to quickly set up a working system that expands over time.
 
-2. Funktsionaalsuse järkjärguline lisamine - Iga uus juurdekasv lisab uusi funktsioone, mis võimaldab kasutajatel uute võimalustega järk-järgult harjuda.
+2. Gradual addition of functionality - Each new increment adds new functionality, allowing users to gradually get used to the new features.
 
-3. Madalad algsed kulud - esimesed juurdekasvud ei nõua märkimisväärseid ressursse, kuna need pakuvad ainult põhifunktsionaalsust.
+3. Low upfront costs - initial deployments do not require significant resources as they only provide basic functionality.
 
-4. Lihtne uuendamine - Kui süsteemis leitakse vigu, saab need hõlpsasti parandada järgmises juurdekasvulahenduses.
+4. Easy upgrades - If bugs are found in the system, they can be easily fixed in the next deployment.
 
-## Puudused
+## Weaknesses
 
-1. Mitte alati täielik funktsionaalsus - varajases etapis ei pruugi süsteem olla piisavalt funktsionaalne ja selle osad ei pruugi olla täielikult välja töötatud või testitud.
+1. Not always full functionality - at an early stage, the system may not be sufficiently functional and parts may not be fully developed or tested.
 
-2. Haldamise keerukus - Mitme astme haldamine võib olla keeruline, kuna uute funktsioonide lisamine ja nende integreerimine süsteemi tuleb koordineerida.
+2. Management complexity - Managing multiple tiers can be complex, as the addition of new features and their integration into the system needs to be coordinated.
 
-# Võrdlus: Iteratiivne vs Inkrementaalne
+# Comparison: Iterative vs Incremental
 
-### Võrdlus: Iteratiivne vs Inkrementaalne mudel
+### Comparison: Iterative vs Incremental Model
 
-| **Omadus**                  | **Iteratiivne mudel**                               | **Inkrementaalne mudel**                              |
-|-----------------------------|-----------------------------------------------------|-----------------------------------------------------|
-| **Lähenemine**               | Tsükliline (sammude kordamine)                      | Kasvav (järkjärguline lisamine)                      |
-| **Tagasiside sagedus**       | Kõrge, iga tsükli järel                              | Madalam, iga inkremendi järel                         |
-| **Sobivus projekti tüübi järgi** | Projektid, mis vajavad kiiret kohanemist ja pidevat täiustamist | Projektid, kus funktsionaalsus lisandub samm-sammult |
-| **Riskide juhtimine**        | Madal risk, kuna iga tsükkel on sõltumatu            | Riskid võivad suureneda, kuna iga inkrement lisab uusi komponente |
-| **Funktsionaalsuse valmimise järjekord** | Funktsionaalsus areneb iga tsükli jooksul     | Funktsionaalsus lisandub inkremente kaupa            |
+| **Feature**                  | **Iterative Model**                               | **Incremental Model**                              |
+|-----------------------------|---------------------------------------------------|----------------------------------------------------|
+| **Approach**                 | Cyclical (repeating steps)                        | Growing (gradual addition)                         |
+| **Feedback Frequency**       | High, after each cycle                            | Lower, after each increment                        |
+| **Suitability for Project Type** | Projects that require quick adaptation and continuous improvement | Projects where functionality is added step by step |
+| **Risk Management**          | Low risk, as each cycle is independent            | Risks may increase as each increment adds new components |
+| **Functionality Completion Order** | Functionality develops through each cycle   | Functionality is added incrementally               |
