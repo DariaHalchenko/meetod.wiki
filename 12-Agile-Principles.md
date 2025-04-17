@@ -20,6 +20,7 @@ Agile is a set of methodologies and principles focused on flexibility and quick 
 
 ![](https://www.designveloper.com/wp-content/uploads/2023/05/12-agile-principles-image.png)
 
+
 ![](https://biggerplate.blob.core.windows.net/mindmaps/preview/xl/ryN3xySp_Agile-Mind-Maps-12-Agile-Principles-mind-map.png)
 
 1. **Customer satisfaction through early and continuous delivery**
