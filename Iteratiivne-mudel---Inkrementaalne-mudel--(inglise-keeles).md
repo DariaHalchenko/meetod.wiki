@@ -63,7 +63,7 @@ The incremental model is an approach in which a software product is created step
 
 4. **Testing** – The first step is tested to ensure it works correctly.
 
-5. ** Enhancements and corrections** – With each subsequent step, new features are added and the system is improved.
+5. **Enhancements and corrections** – With each subsequent step, new features are added and the system is improved.
 
 6. **Deployment** – At the end, the system is ready for use once all increments have been developed and tested.
 
