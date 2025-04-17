@@ -1,8 +1,3 @@
-# The aim of the lesson:
-The aim is to familiarise you with different software development methods: the Iterative/Incremental approach and the Waterfall method.
-
-The Iterative/Incremental approach is a development method in which a system is built incrementally in small, iterative steps.
-
 # Waterfall 
 Waterfall is a traditional, cascading method of software development, where each successive stage starts only after the previous stage has been completed.
 
@@ -34,3 +29,21 @@ Waterfall is a sequential approach to software development where each phase of a
  - Mistakes made early on are expensive to fix.
  - Client only sees the result at the end
  - Inefficient for undefined requirements
+
+## Waterfall Methodology: More information
+
+* **Predictability:** Waterfall provides a structured, linear approach that is useful for planning project timelines, budgets, and resources because each phase of the project is completed before the next phase begins.
+
+* **Documentation:** The Waterfall methodology places great emphasis on thorough documentation at each phase so that all requirements and design decisions are well documented and defined before moving on to the next phase. This is especially important for industries with high compliance requirements such as healthcare and finance.
+
+* **Best suited to small**, well-defined projects: Waterfall works best when the scope, timeline and requirements of the project are clearly defined from the outset and unlikely to change. This makes the methodology suitable for small projects or products with a fixed scope and minimal uncertainty.
+
+* **Risk Management:** Due to its linear nature, risks are often not identified until late in the development process and can only be addressed after most of the work has been completed. This can lead to high costs if problems are discovered too late.
+
+## Typical Waterfall use cases:
+
+* **Regulatory and standards-intensive industries:** Projects in industries such as healthcare, finance or government agencies where strict regulations, standards and documentation of all phases are required.
+
+* **Small Projects:** Projects with well-defined requirements, limited scope and short timelines where flexibility is not as important and the benefits of iterative development are not critical.
+
+* **Software development with fixed deliverables:** When an end result with predefined requirements and deadlines is needed.
