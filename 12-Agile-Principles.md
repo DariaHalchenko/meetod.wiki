@@ -20,9 +20,6 @@ Agile is a set of methodologies and principles focused on flexibility and quick 
 
 ![](https://www.designveloper.com/wp-content/uploads/2023/05/12-agile-principles-image.png)
 
-
-![](https://biggerplate.blob.core.windows.net/mindmaps/preview/xl/ryN3xySp_Agile-Mind-Maps-12-Agile-Principles-mind-map.png)
-
 1. **Customer satisfaction through early and continuous delivery**
 
     The primary priority of Agile is to satisfy customer needs through early and continuous software delivery. This allows for quick feedback and better ROI (Return on Investment).
@@ -169,6 +166,8 @@ Changes in the project often require reworking previously completed stages, whic
     **Agile** is better suited for projects where requirements can change during the development process and flexibility is required.
 
     **Traditional methodologies** are better suited for projects where requirements are predefined and it is important to follow a strict sequence with a fixed timeframe and budget.
+
+![](https://biggerplate.blob.core.windows.net/mindmaps/preview/xl/OKG4aO2i_Agile-Principles-mind-map.png)
 
 Characteristic | Flexible Methodologies | **Traditional Methodologies**
 -- | -- | --
