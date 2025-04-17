@@ -167,7 +167,7 @@ Changes in the project often require reworking previously completed stages, whic
 
     **Traditional methodologies** are better suited for projects where requirements are predefined and it is important to follow a strict sequence with a fixed timeframe and budget.
 
-![](https://biggerplate.blob.core.windows.net/mindmaps/preview/xl/OKG4aO2i_Agile-Principles-mind-map.png)
+![](https://www.edrawsoft.com/templates/images/agile-principles-mind-map.png)
 
 Characteristic | Flexible Methodologies | **Traditional Methodologies**
 -- | -- | --
