@@ -2,6 +2,8 @@ Scrum is a methodology for organizing a collaborative workflow based on step-by-
 
 Scrum refers to a family of flexible Agile methods. Often these two concepts are used as synonyms, but this is incorrect. Scrum is a specific example of the Agile approach. It represents a specific production methodology, while Agile is more of a philosophy or a set of values.
 
+![](https://thedigitalprojectmanager.com/wp-content/uploads/2024/05/dpm-scrum-methodology-complete-guide-infographic-01.png)
+
 Features of Scrum are team approach and non-standard distribution of responsibilities in the team. Both company employees and business customers are involved in the process.
 
 ## Why Scrum methodology is needed
@@ -26,5 +28,74 @@ While working according to the Scrum methodology, fundamental principles should 
 | - Open information exchange makes the work as transparent as possible.                                                                                   |                                                                                                                |
 | - Daily visibility of achievements maintains a high level of motivation.                                                                                  |                                                                                                                |
 
+![](https://www.nimblework.com/wp-content/uploads/2022/12/scrum-methodology.webp)
 
-[SCRUM](https://blog.skillfactory.ru/glossary/scrum/ )
+## Team Formation
+
+A Scrum team is a cohesive unit, consisting of 6–10 specialists with different skill sets, working towards a common goal. The Scrum team typically includes:
+
+    * Product Owner: The customer or their representative. They guide developers, communicate new product requirements, and ensure the work is aligned with the right direction. The Product Owner facilitates effective communication between the customer, developers, and users and understands business and market needs.
+
+    * Scrum Master: A facilitator who ensures that Scrum principles are followed. Their role is not to manage developers but to guide the team, resolve issues, and remove obstacles hindering progress.
+
+    * Developers: Individuals with varying expertise, forming a team tailored to each project. The team works from start to finish and should complement each other's skills. There is no formal leader, and the process is based on equality.
+
+## Short Cycle (Sprint) Planning
+
+A Sprint is a period during which the team creates and refines a part of the product, ensuring readiness for changes and avoiding extensive revisions.
+
+Each Sprint starts with a planning session. The entire team, including the Product Owner, Scrum Master, and developers, reviews the product backlog. Based on this, tasks for the current Sprint are defined, forming the Sprint backlog.
+
+The team then evaluates the work and sets the Sprint duration (typically about two weeks).
+
+Three possible outcomes:
+
+    * The team doesn't meet the deadline: the client adjusts the schedule to achieve the goal.
+
+    * The team meets the deadline: the client approves the result, and developers move to the next Sprint.
+
+    * The team finishes early: developers tackle additional tasks within the remaining time.
+
+Meeting deadlines organizes the workflow, sets the rhythm, and helps developers manage their time. A Sprint is considered complete when the team delivers a product that satisfies the client and is ready for use.
+
+## Scrum board
+
+The team uses physical or software boards, the space of which is divided into parts reflecting the stages of work on the product. Their number can vary, but necessarily includes three components (from left to right):
+
+    * planned tasks;
+    * tasks in active work;
+    * completed tasks.
+
+The board is a visual representation of the workflow at different stages. With its help, each team member can control their work and keep track of the project.
+
+![](https://cdn-gcp.new.marutitech.com/physical_scrum_board_min_1500x825_9a42a6d563.png)
+
+## Principles of Scrum team work
+
+While working according to the Scrum methodology, fundamental principles should be followed:
+
+    * **Continuous Improvement.** The product improves due to self-improvement of the whole team.
+    * **Autonomy.** Each participant is responsible for his/her part of the work and for the overall result.
+    * **Cross-functionality.** The presence of people with different skills in the team makes it self-sufficient.
+
+Benefit | Description
+-- | --
+Predictability | The fixed length of each Sprint helps teams estimate progress and plan ahead.
+Frequent Feedback | Sprint Reviews provide opportunities to gather feedback and adjust quickly.
+Continuous Improvement | Sprint Retrospectives help teams identify areas for improvement and optimize performance.
+Focus | The time-boxing aspect of Sprints helps the team stay focused on delivering high-value work.
+
+# How Planning Poker Works:
+
+1. Participants: All team members, typically the Development Team, participate in the estimation session.
+  
+2. Cards: Each participant has a deck of cards with numbers (usually Fibonacci sequence numbers like 1, 2, 3, 5, 8, 13, 21, etc.). These numbers represent the relative effort or complexity of a task.
+
+3. Process:
+   - Step 1: The Product Owner or Scrum Master presents a user story or task to the team.
+   - Step 2: Team members discuss the story briefly to clarify requirements and details.
+   - Step 3: Each team member privately selects a card that represents their estimate of the task's complexity or effort.
+   - Step 4: Once all team members have selected a card, everyone reveals their chosen card at the same time.
+   - Step 5: If there is a wide variation in estimates, the team discusses the reasoning behind the estimates, and another round of voting may occur until a consensus is reached.
+
+4. Consensus: The goal is to find a reasonable estimate, often through discussion and comparison of different perspectives, ensuring everyone understands the task’s complexity.
