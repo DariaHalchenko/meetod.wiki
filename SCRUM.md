@@ -98,3 +98,46 @@ Focus | The time-boxing aspect of Sprints helps the team stay focused on deliver
    - Step 5: If there is a wide variation in estimates, the team discusses the reasoning behind the estimates, and another round of voting may occur until a consensus is reached.
 
 4. Consensus: The goal is to find a reasonable estimate, often through discussion and comparison of different perspectives, ensuring everyone understands the task’s complexity.
+
+## Scrum Artifacts
+
+Scrum artifacts are objects that help the team and stakeholders track the product's state and the progress of work. The main artifacts include:
+
+* **Product Backlog:** A list of all tasks and requirements that need to be completed to create and improve the product. The backlog is dynamic and updated based on changes in business requirements or external conditions.
+
+* **Sprint Backlog:** A subset of tasks from the Product Backlog that the team needs to complete in the current sprint. This is the sprint plan.
+
+* **Increment:** The final result of the team's work for the sprint. This is the added value to the product, which should be ready for use.
+
+## Scrum Events
+
+Scrum consists of various events that help organize the workflow and ensure regular checking and improvement. The main events are:
+
+* **Sprint Planning:** The process during which the team decides which tasks from the Product Backlog will be included in the Sprint Backlog.
+
+* **Daily Scrum:** A brief meeting (usually 15 minutes) where team members discuss what they've done, what they plan to do, and any issues they're facing.
+
+* **Sprint Review:** At the end of the sprint, the team presents the completed work to the customer or stakeholders and gathers feedback.
+
+* **Sprint Retrospective:** A meeting where the team discusses what went well, what could be improved, and what changes need to be made for the next sprint.
+
+## Challenges of Implementing Scrum
+
+Implementing Scrum can face several challenges, especially in the early stages:
+
+* **Inexperienced Team:** Scrum requires experienced professionals who understand the core principles and practices.
+
+* **Resistance to Change:** Some teams may resist switching to Scrum, as it requires changes in culture and habits.
+
+* **Lack of Management Involvement:** For successful implementation, it is essential to have full involvement from management and stakeholders, especially in large organizations.
+
+| **Aspect**        | **Scrum**                                                                                  | **Kanban**                                                                                          |
+|-------------------|--------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|
+| **Structure**     | Based on Sprints, with a fixed duration and a limit on the number of tasks to complete per Sprint. | No fixed durations (no Sprints). Tasks flow continuously, as they are ready to be worked on.       |
+| **Work Process**  | Work is divided into time-boxed iterations (Sprints), typically lasting 2-4 weeks.           | Work is continuous, tasks are pulled from the backlog as capacity allows.                           |
+| **Focus**         | Focus on delivering a set of tasks within each Sprint.                                      | Focus on limiting the amount of work in progress (WIP) at any given time.                           |
+| **Flexibility**   | Less flexibility during a Sprint; changes can only be made after the Sprint ends.           | More flexibility as work items can be added or changed at any time without the need for a Sprint.   |
+| **Team Workflow** | Teams work in collaborative Sprints with regular reviews, retrospectives, and planning.     | Teams work on tasks as they come, with a focus on continuous flow and no regular time-boxed events. |
+| **Metrics**       | Uses metrics like velocity and story points to measure progress and productivity.          | Uses metrics like cycle time and lead time to track the time it takes for tasks to be completed.     |
+| **Suitability**   | Best suited for projects with clearly defined goals and regular feedback cycles.            | Ideal for projects with a steady stream of work or for teams focusing on continuous delivery.        |
+
