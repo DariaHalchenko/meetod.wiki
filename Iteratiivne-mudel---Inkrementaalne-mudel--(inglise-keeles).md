@@ -35,17 +35,17 @@ In all of these examples, the cycle is repeated along with improvements and opti
 
 ## Benefits
 
-1. Get the first version quickly - you can get the first working version up and running fairly quickly, giving you an idea of how the system works.
+1. **Get the first version quickly** - you can get the first working version up and running fairly quickly, giving you an idea of how the system works.
 
-2. Feedback integration - developers can quickly get feedback from users and other stakeholders to make the necessary changes.
+2. **Feedback integration** - developers can quickly get feedback from users and other stakeholders to make the necessary changes.
 
-3. Reducing risks - Because each cycle is small and independent, it helps to quickly detect and correct errors, minimising risks.
+3. **Reducing risks** - Because each cycle is small and independent, it helps to quickly detect and correct errors, minimising risks.
 
 ## Weaknesses
 
-1. Repeated work - Some changes or additions may require work to be repeated several times, which can slow down the development process.
+1. **Repeated work** - Some changes or additions may require work to be repeated several times, which can slow down the development process.
 
-2. Time and resource costs - Each cycle may require additional time and resources as a new version needs testing and refinement.
+2. **Time and resource costs** - Each cycle may require additional time and resources as a new version needs testing and refinement.
 
 
 ***
@@ -55,17 +55,17 @@ In all of these examples, the cycle is repeated along with improvements and opti
 The incremental model is an approach in which a software product is created step-by-step by adding new features (increments) to the system. Each increment represents a completed but partial version of the system, which is gradually added to the final version. In the early stages, core functionalities are developed, and additional features are added later.
 ## Main steps:
 
-    1. **Requirement definition** – In the initial phase, the main system requirements are identified, which will be implemented in different stages.
+1. **Requirement definition** – In the initial phase, the main system requirements are identified, which will be implemented in different stages.
 
-    2. **Design** – A detailed design is created, covering the entire system while taking into account the addition of new features at each stage.
+2. **Design** – A detailed design is created, covering the entire system while taking into account the addition of new features at each stage.
 
-    3. **Development** – The first step is developed, including the core functionalities.
+3. **Development** – The first step is developed, including the core functionalities.
 
-    4. **Testing** – The first step is tested to ensure it works correctly.
+4. **Testing** – The first step is tested to ensure it works correctly.
 
-    5. ** Enhancements and corrections** – With each subsequent step, new features are added and the system is improved.
+5. ** Enhancements and corrections** – With each subsequent step, new features are added and the system is improved.
 
-    6. **Deployment** – At the end, the system is ready for use once all increments have been developed and tested.
+6. **Deployment** – At the end, the system is ready for use once all increments have been developed and tested.
 
 ## Example of Increments
 
@@ -75,19 +75,19 @@ In the development process of user registration software, only registration and 
 
 ## Benefits
 
-1. A quick start - the first step is to quickly set up a working system that expands over time.
+1. **A quick start** - the first step is to quickly set up a working system that expands over time.
 
-2. Gradual addition of functionality - Each new increment adds new functionality, allowing users to gradually get used to the new features.
+2. **Gradual addition of functionality** - Each new increment adds new functionality, allowing users to gradually get used to the new features.
 
-3. Low upfront costs - initial deployments do not require significant resources as they only provide basic functionality.
+3. **Low upfront costs** - initial deployments do not require significant resources as they only provide basic functionality.
 
-4. Easy upgrades - If bugs are found in the system, they can be easily fixed in the next deployment.
+4. **Easy upgrades** - If bugs are found in the system, they can be easily fixed in the next deployment.
 
 ## Weaknesses
 
-1. Not always full functionality - at an early stage, the system may not be sufficiently functional and parts may not be fully developed or tested.
+1. **Not always full functionality** - at an early stage, the system may not be sufficiently functional and parts may not be fully developed or tested.
 
-2. Management complexity - Managing multiple tiers can be complex, as the addition of new features and their integration into the system needs to be coordinated.
+2. **Management complexity** - Managing multiple tiers can be complex, as the addition of new features and their integration into the system needs to be coordinated.
 
 # Comparison: Iterative vs Incremental
 
