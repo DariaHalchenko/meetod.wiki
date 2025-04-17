@@ -8,7 +8,7 @@ Iterative development model is a process in which software products are created 
 
 2. **Flexibility to Changes** – By dividing the work into smaller parts, it's easier to make changes to the system when new requirements or issues arise.
 
-3. **Prototyping **– The first version may be a prototype that is gradually improved and brought to a final version.
+3. **Prototyping**– The first version may be a prototype that is gradually improved and brought to a final version.
 
 4. **Sustainability** – Each cycle helps improve the system, reducing project errors and risks.
 
