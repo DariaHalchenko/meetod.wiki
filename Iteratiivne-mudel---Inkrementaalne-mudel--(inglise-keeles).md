@@ -1,34 +1,34 @@
-# Iteratiivne mudel
-Iteratiivne arendusmudel on protsess, mille puhul tarkvaratoodete loomine toimub samm-sammult, mitme tsükli (iteratsiooni) kaudu. Iga iteratsioon parandab või lisab süsteemi uusi osi ning saadud tagasiside põhjal tehakse muudatusi ja parandusi järgmises tsüklis. Peamine eesmärk on süsteemi pidev arendamine, pakkudes pärast iga iteratsiooni toote töötavaid versioone.
+# Iterative Model
 
-##   Peamised omadused
+Iterative development model is a process in which software products are created step-by-step through multiple cycles (iterations). Each iteration improves or adds new parts to the system, and based on the received feedback, changes and corrections are made in the next cycle. The main goal is continuous system development, delivering working versions of the product after each iteration.
 
-1. Korduv areng - areng toimub korduvate tsüklite kaudu, kus iga uus tsükkel tugineb eelmisele ja täiustab seda.
+## Key Features
+1. **Repeated Development** – Development occurs through repeated cycles, where each new cycle builds on and improves the previous one.
+**Cyclic Feedback** – After each development cycle, feedback is collected from users or the development team, which helps guide further work.
 
-2. Tsükliline tagasiside - Pärast iga arendustsüklit saame kasutajatelt või arendusmeeskonnalt tagasisidet, mis aitab suunata edasist tööd.
+2. **Flexibility to Changes** – By dividing the work into smaller parts, it's easier to make changes to the system when new requirements or issues arise.
 
-3. Muutuste paindlikkus - Jagades töö väiksemateks tükkideks, on lihtne teha süsteemi muudatusi, kui tekivad uued nõuded või probleemid.
+3. **Prototyping **– The first version may be a prototype that is gradually improved and brought to a final version.
 
-4. Prototüüpimine - Esimene versioon võib olla prototüüp, mida järk-järgult täiustatakse ja viiakse lõplikku versiooni.
+4. **Sustainability** – Each cycle helps improve the system, reducing project errors and risks.
 
-5. Jätkusuutlikkus - Iga tsükkel aitab süsteemi täiustada, vähendades projekti vigu ja riske.
+## Example of an Iteration
 
-##  Iteratsiooni näide
-1.  Tehnilised arengud
-Inseneriteaduses toimub uute funktsioonide loomine või vigade parandamine sageli mitme tsükli jooksul. Arendajad saavad luua erinevaid funktsioonide või lahenduste versioone, testida neid, koguda tagasisidet ja valida kõige tõhusamad versioonid edasiseks täiustamiseks. See on just iteratiivne lähenemisviis: loo, testi, analüüsi, paranda.
+    1. Technical development
+    In engineering, the creation of new features or the fixing of bugs often takes place over several cycles. Developers can create different versions of features or solutions, test them, gather feedback, and choose the most effective versions for further refinement. This is exactly the iterative approach: create, test, analyze, improve.
 
-2. Tootearendus
-Ka toodete turuletoomine võib olla iteratiivne protsess. Tootjad võivad ühe ja sama seadme mitu versiooni välja anda, parandades selle funktsioone ja disaini kasutajate tagasiside põhjal. Näiteks mobiiltelefone või kõrvaklappe uuendatakse ja parandatakse korrapäraselt selle põhjal, mis eelmises versioonis hästi toimis ja mis mitte. Tegemist on ka iteratiivse mudeliga, kus iga uus toode tugineb eelmisele.
+    2. Product development
+    Launching products can also be an iterative process. Manufacturers may release several versions of the same device, improving its functionality and design based on user feedback. For example, mobile phones or headphones are regularly updated and improved based on what worked and what didn’t in the previous version. This is also an iterative model, where each new product builds on the previous one.
 
-3. Müügitegevus:
-Müügiosakondades saab iteratiivset lähenemisviisi rakendada näiteks masspostituste puhul, kus on erinevad e-posti teemaridade variatsioonid. Mitme variandi testimine võimaldab kindlaks teha, milline neist tõmbab rohkem tähelepanu või toob kaasa rohkem klikke. Tulemusi analüüsides ja selle analüüsi põhjal korrigeerides muutuvad müügisaadetised tõhusamaks. Ka see on iteratiivne protsess.
+    3. Sales activities
+    In sales departments, the iterative approach can be applied, for example, in mass mailing, where different subject line variations are tested. Testing multiple versions helps determine which one attracts more attention or generates more clicks. By analyzing the results and adjusting based on that analysis, sales emails become more effective. This is also an iterative process.
 
-4. Marketing:
-Turundus hõlmab sageli iteratiivseid protsesse, eriti kui tegemist on reklaammaterjalide või strateegiate testimisega. Näiteks A/B-testide läbiviimine on klassikaline näide iteratiivsest lähenemisviisist. Turundajad loovad mitu reklaami- või tekstiversiooni, testivad neid, analüüsivad tulemusi ja teevad muudatusi, et parandada publiku reaktsiooni. Nende protsesside pidev kordamine ja andmete põhjal paranduste tegemine on iteratiivne mudel.
+    4. Marketing
+    Marketing often involves iterative processes, especially when testing advertising materials or strategies. For example, conducting A/B tests is a classic example of the iterative approach. Marketers create several ad or text versions, test them, analyze the results, and make changes to improve audience response. The repeated execution of these processes and making data-driven improvements is the iterative model.
 
-Näiteks tarkvaraarenduse algfaasis luuakse põhiline kasutajaliides. Järgmisel iteratsioonil lisatakse andmebaasi tugi ning järgmistel iteratsioonidel lisatakse kasutajate tagasiside põhjal uusi funktsioone ja täiustusi.
+For example, in the early stages of software development, a basic user interface is created. In the next iteration, database support is added, and in following iterations, new features and improvements are implemented based on user feedback.
 
-Kõigi nende näidete puhul kordub tsükkel koos paranduste ja optimeerimistega, mis on iteratiivse mudeli põhiprintsiip.
+In all of these examples, the cycle is repeated along with improvements and optimizations, which is the core principle of the iterative model.
 
 ![](https://lh6.googleusercontent.com/tKHgp1jzF011EbWfODbsapt9-RinhR-BUMCJyhmhNW63UnX3V0FFhW2g6h7YnndgJgXPnKNEkuvft_Szd_SpiduTYvzKO32dvWGZphYkQUvsvDG3ivzdJBg2aGxf0XsuVCydDohGBvVolsWxBw)
 ![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fdblinov.com%2Fblog%2Ftpost%2Ff8l700dbk1-sleng-iterativnii-protsess&psig=AOvVaw0NRgOyis6fEbzBi045hp27&ust=1744356199086000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCODq_P_3zIwDFQAAAAAdAAAAABAE)
