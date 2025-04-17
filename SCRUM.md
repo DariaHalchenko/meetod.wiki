@@ -34,11 +34,11 @@ While working according to the Scrum methodology, fundamental principles should 
 
 A Scrum team is a cohesive unit, consisting of 6–10 specialists with different skill sets, working towards a common goal. The Scrum team typically includes:
 
-    * Product Owner: The customer or their representative. They guide developers, communicate new product requirements, and ensure the work is aligned with the right direction. The Product Owner facilitates effective communication between the customer, developers, and users and understands business and market needs.
+* Product Owner: The customer or their representative. They guide developers, communicate new product requirements, and ensure the work is aligned with the right direction. The Product Owner facilitates effective communication between the customer, developers, and users and understands business and market needs.
 
-    * Scrum Master: A facilitator who ensures that Scrum principles are followed. Their role is not to manage developers but to guide the team, resolve issues, and remove obstacles hindering progress.
+* Scrum Master: A facilitator who ensures that Scrum principles are followed. Their role is not to manage developers but to guide the team, resolve issues, and remove obstacles hindering progress.
 
-    * Developers: Individuals with varying expertise, forming a team tailored to each project. The team works from start to finish and should complement each other's skills. There is no formal leader, and the process is based on equality.
+* Developers: Individuals with varying expertise, forming a team tailored to each project. The team works from start to finish and should complement each other's skills. There is no formal leader, and the process is based on equality.
 
 ## Short Cycle (Sprint) Planning
 
@@ -50,11 +50,11 @@ The team then evaluates the work and sets the Sprint duration (typically about t
 
 Three possible outcomes:
 
-    * The team doesn't meet the deadline: the client adjusts the schedule to achieve the goal.
+* The team doesn't meet the deadline: the client adjusts the schedule to achieve the goal.
 
-    * The team meets the deadline: the client approves the result, and developers move to the next Sprint.
+* The team meets the deadline: the client approves the result, and developers move to the next Sprint.
 
-    * The team finishes early: developers tackle additional tasks within the remaining time.
+* The team finishes early: developers tackle additional tasks within the remaining time.
 
 Meeting deadlines organizes the workflow, sets the rhythm, and helps developers manage their time. A Sprint is considered complete when the team delivers a product that satisfies the client and is ready for use.
 
@@ -62,9 +62,9 @@ Meeting deadlines organizes the workflow, sets the rhythm, and helps developers 
 
 The team uses physical or software boards, the space of which is divided into parts reflecting the stages of work on the product. Their number can vary, but necessarily includes three components (from left to right):
 
-    * planned tasks;
-    * tasks in active work;
-    * completed tasks.
+* planned tasks;
+* tasks in active work;
+* completed tasks.
 
 The board is a visual representation of the workflow at different stages. With its help, each team member can control their work and keep track of the project.
 
