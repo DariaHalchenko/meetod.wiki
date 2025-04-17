@@ -163,9 +163,9 @@ Changes in the project often require reworking previously completed stages, whic
 
 ## When to use it?
 
-    **Agile** is better suited for projects where requirements can change during the development process and flexibility is required.
+**Agile** is better suited for projects where requirements can change during the development process and flexibility is required.
 
-    **Traditional methodologies** are better suited for projects where requirements are predefined and it is important to follow a strict sequence with a fixed timeframe and budget.
+**Traditional methodologies** are better suited for projects where requirements are predefined and it is important to follow a strict sequence with a fixed timeframe and budget.
 
 ![](https://www.edrawsoft.com/templates/images/agile-principles-mind-map.png)
 
