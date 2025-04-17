@@ -16,12 +16,18 @@ While working according to the Scrum methodology, fundamental principles should 
 * **Autonomy.** Each participant is responsible for his/her part of the work and for the overall result.
 * **Cross-functionality.** The presence of people with different skills in the team makes it self-sufficient.
 
-| **Преимущества**                                                                                                                                          | **Недостатки**                                                                                                 |
-|----------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
-| - Команда работает небольшими этапами, на каждом из которых определяются цели и способы их достижения, что повышает скорость работы.                     | - Scrum не подходит для слишком больших и сложных проектов, так как могут возникнуть проблемы с координацией команд. |
-| - Команда одновременно работает над разными задачами проекта и быстрее достигает желаемой цели.                                                          | - Необходим высокий уровень доверия в команде.                                                                 |
-| - Большие задачи дробятся на мелкие, поэтому удобно вносить корректировки в процессе работы.                                                              | - После продолжительного периода работы падает динамика производительности, команду нужно перестраивать или разрушать. |
-| - Благодаря быстрой реакции на изменения и устранение ошибок минимизируются финансовые риски.                                                               | - Заказчик должен постоянно общаться с командой и давать обратную связь.                                         |
-| - Каждый член команды знает, за что отвечает.                                                                                                              |                                                                                                                |
-| - Открытый обмен информацией делает работу максимально прозрачной.                                                                                       |                                                                                                                |
-| - Ежедневная видимость достижений поддерживает высокий уровень мотивации.                                                                                 |                                                                                                                |
+<html><body>
+<!--StartFragment--><html><head></head><body>
+Advantages | Disadvantages
+-- | --
+- The team works in small stages, with goals and methods for achieving them determined at each stage, which increases work speed. | - Scrum is not suitable for very large and complex projects, as coordination issues may arise.
+- The team works on different tasks of the project simultaneously and reaches the desired goal faster. | - A high level of trust is required within the team.
+- Large tasks are broken down into smaller ones, making it easier to make adjustments during the process. | - After an extended period of work, productivity may drop, requiring the team to be restructured or disbanded.
+- Due to quick responses to changes and error corrections, financial risks are minimized. | - The customer must constantly communicate with the team and provide feedback.
+- Each team member knows their responsibilities. |  
+- Open information exchange makes the work as transparent as possible. |  
+- Daily visibility of achievements maintains a high level of motivation. |  
+
+</body></html><!--EndFragment-->
+</body>
+</html>
