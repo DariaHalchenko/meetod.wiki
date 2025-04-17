@@ -13,7 +13,7 @@ The approach is flexible and allows for experimentation, so it is effective when
 While working according to the Scrum methodology, fundamental principles should be followed:
 
 * **Continuous Improvement.** The product improves due to self-improvement of the whole team.
-* **Autonomy. **Each participant is responsible for his/her part of the work and for the overall result.
+* **Autonomy.**Each participant is responsible for his/her part of the work and for the overall result.
 * **Cross-functionality.** The presence of people with different skills in the team makes it self-sufficient.
 
 | **Преимущества**                                                                                                                                          | **Недостатки**                                                                                                 |
