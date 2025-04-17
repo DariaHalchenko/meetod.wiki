@@ -16,18 +16,12 @@ While working according to the Scrum methodology, fundamental principles should 
 * **Autonomy.** Each participant is responsible for his/her part of the work and for the overall result.
 * **Cross-functionality.** The presence of people with different skills in the team makes it self-sufficient.
 
-<html><body>
-<!--StartFragment--><html><head></head><body>
-Advantages | Disadvantages
--- | --
-- The team works in small stages, with goals and methods for achieving them determined at each stage, which increases work speed. | - Scrum is not suitable for very large and complex projects, as coordination issues may arise.
-- The team works on different tasks of the project simultaneously and reaches the desired goal faster. | - A high level of trust is required within the team.
-- Large tasks are broken down into smaller ones, making it easier to make adjustments during the process. | - After an extended period of work, productivity may drop, requiring the team to be restructured or disbanded.
-- Due to quick responses to changes and error corrections, financial risks are minimized. | - The customer must constantly communicate with the team and provide feedback.
-- Each team member knows their responsibilities. |  
-- Open information exchange makes the work as transparent as possible. |  
-- Daily visibility of achievements maintains a high level of motivation. |  
-
-</body></html><!--EndFragment-->
-</body>
-</html>
+| **Advantages**                                                                                                                                           | **Disadvantages**                                                                                             |
+|----------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
+| - The team works in small increments, where goals and ways to achieve them are defined at each stage, which increases the speed of work.                   | - Scrum is not suitable for very large and complex projects, as coordination issues may arise.                   |
+| - The team works on different tasks of the project simultaneously, achieving the desired goal faster.                                                      | - A high level of trust within the team is necessary.                                                          |
+| - Large tasks are broken into smaller ones, making it easy to make adjustments during the work process.                                                     | - After an extended period of work, productivity dynamics drop, requiring the team to be restructured or dismantled. |
+| - Rapid response to changes and error elimination minimizes financial risks.                                                                               | - The client must constantly communicate with the team and provide feedback.                                    |
+| - Each team member knows their responsibilities.                                                                                                           |                                                                                                                |
+| - Open information exchange makes the work as transparent as possible.                                                                                   |                                                                                                                |
+| - Daily visibility of achievements maintains a high level of motivation.                                                                                  |                                                                                                                |
