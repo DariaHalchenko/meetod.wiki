@@ -1,8 +1,8 @@
-**Scrum** is a methodology for organizing a collaborative workflow based on step-by-step development and improvement of a product by a small team of specialists of different profiles.
+Scrum is a methodology for organizing a collaborative workflow based on step-by-step development and improvement of a product by a small team of specialists of different profiles.
 
-**Scrum** refers to a family of flexible Agile methods. Often these two concepts are used as synonyms, but this is incorrect. Scrum is a specific example of the Agile approach. It represents a specific production methodology, while Agile is more of a philosophy or a set of values.
+Scrum refers to a family of flexible Agile methods. Often these two concepts are used as synonyms, but this is incorrect. Scrum is a specific example of the Agile approach. It represents a specific production methodology, while Agile is more of a philosophy or a set of values.
 
-**Features of Scrum **are team approach and non-standard distribution of responsibilities in the team. Both company employees and business customers are involved in the process.
+Features of Scrum are team approach and non-standard distribution of responsibilities in the team. Both company employees and business customers are involved in the process.
 
 ## Why Scrum methodology is needed
 
@@ -12,9 +12,9 @@ The approach is flexible and allows for experimentation, so it is effective when
 
 While working according to the Scrum methodology, fundamental principles should be followed:
 
-*     **Continuous Improvement.** The product improves due to self-improvement of the whole team.
-*     **Autonomy. **Each participant is responsible for his/her part of the work and for the overall result.
-*     **Cross-functionality.** The presence of people with different skills in the team makes it self-sufficient.
+* **Continuous Improvement.** The product improves due to self-improvement of the whole team.
+* **Autonomy. **Each participant is responsible for his/her part of the work and for the overall result.
+* **Cross-functionality.** The presence of people with different skills in the team makes it self-sufficient.
 
 | **Преимущества**                                                                                                                                          | **Недостатки**                                                                                                 |
 |----------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
