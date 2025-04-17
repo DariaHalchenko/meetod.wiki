@@ -157,7 +157,7 @@ Changes in the project often require reworking previously completed stages, whic
 
 ## What is the difference?
 
-* Flexibility: Agile allows you to react quickly to change, while traditional methodologies require strict adherence to pre-planned milestones.
+*     Flexibility: Agile allows you to react quickly to change, while traditional methodologies require strict adherence to pre-planned milestones.
 
 *     Development Cycle: In Agile, the product is built and tested in phases with feedback, while in traditional methods the product can only be fully completed at the end of all phases.
 
@@ -168,6 +168,25 @@ Changes in the project often require reworking previously completed stages, whic
     **Agile** is better suited for projects where requirements can change during the development process and flexibility is required.
 
     **Traditional methodologies** are better suited for projects where requirements are predefined and it is important to follow a strict sequence with a fixed timeframe and budget.
+
+Characteristic | Iterative Model | Incremental Model
+-- | -- | --
+Approach | Cyclical (repetition of steps) | Growing (gradual addition)
+Feedback Frequency | High, after each cycle | Lower, after each increment
+Suitability by Project Type | Projects requiring quick adaptation and continuous improvement | Projects where functionality is added step by step
+Risk Management | Low risk, as each cycle is independent | Risks may increase, as each increment adds new components
+Order of Functionality Completion | Functionality evolves during each cycle | Functionality is added incrementally
+Characteristic | Iterative Model | Incremental Model
+Approach | Cyclical (repetition of steps) | Growing (gradual addition)
+Feedback Frequency | High, after each cycle | Lower, after each increment
+Suitability by Project Type | Projects requiring quick adaptation and continuous improvement | Projects where functionality is added step by step
+Risk Management | Low risk, as each cycle is independent | Risks may increase, as each increment adds new components
+Order of Functionality Completion | Functionality evolves during each cycle | Functionality is added incrementally
+Characteristic | Flexible Methodologies | Traditional Methodologies
+Adaptability | Highly adaptable, allowing quick changes during the project | Follows a fixed sequence, less adaptable to changes
+Customer Engagement | Close collaboration with customers throughout the project | Customer involvement is mainly at the beginning
+Development Process | Iterative, broken into small cycles with frequent feedback | Linear, with planning at the beginning and phased implementation
+Team Dynamics | Emphasis on self-regulation, collaboration, and flexibility | Hierarchical organization, with a clear division of roles
 
 ***
 
@@ -196,5 +215,6 @@ VUCA is an acronym that represents the complex and unpredictable environments th
 
 Using VUCA analysis enables project managers and teams to assess the environment and adapt to changes. Agile and Scrum are popular methodologies because they support teams in working in such unstable and unpredictable environments.
 
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.bitesizelearning.co.uk%2Fresources%2Fvuca-volatility-uncertainty-complexity-ambiguity&psig=AOvVaw32nEH0Wvqk2gJXtOUAUf1L&ust=1744957786253000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCOjm17y43owDFQAAAAAdAAAAABAE)
 
 ***
