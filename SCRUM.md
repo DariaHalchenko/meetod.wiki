@@ -25,3 +25,6 @@ While working according to the Scrum methodology, fundamental principles should 
 | - Each team member knows their responsibilities.                                                                                                           |                                                                                                                |
 | - Open information exchange makes the work as transparent as possible.                                                                                   |                                                                                                                |
 | - Daily visibility of achievements maintains a high level of motivation.                                                                                  |                                                                                                                |
+
+
+[SCRUM](https://blog.skillfactory.ru/glossary/scrum/ )
