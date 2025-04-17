@@ -18,7 +18,7 @@ Agile is a set of methodologies and principles focused on flexibility and quick 
 
     3. Dependence on team skill and self-discipline.
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/6605c1bd-6614-4c73-a428-947ec2fe6a61/07dccb0d-e4f5-4a73-8635-1cebf749fc45/image.png)
+![](https://prod-files-secure.s3.us-west-2.amazonaws.com/6605c1bd-6614-4c73-a428-947ec2fe6a61/07dccb0d-e4f5-4a73-8635-1cebf749fc45/)
 
 # VUCA
 **VUCA (Volatility, Uncertainty, Complexity, Ambiguity)**
